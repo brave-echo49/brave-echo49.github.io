@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男人网址_男性成长视频平台_男人网址官网</title>
+<meta name="description" content="男人网址官方网站，专注男性成长与生活方式的原创视频平台，汇聚职场、健身、户外、手工与情感内容，为创作者与企业搭建高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151b26'/%3E%3Cpath d='M18 44V20l14 12 14-12v24' stroke='%23ff5a3c' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#151b26;
+  --ink-2:#242e3d;
+  --paper:#f3f1ec;
+  --card:#ffffff;
+  --line:#e2ded6;
+  --accent:#ff5a3c;
+  --accent-2:#ffb020;
+  --muted:#6c7482;
+  --radius:16px;
+  --shadow:0 18px 40px -24px rgba(21,27,38,.5);
+  --head-h:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{scroll-margin-top:var(--head-h)}
+
+/* ---------- sticky top ---------- */
+.top-stack{position:sticky;top:0;z-index:60;box-shadow:0 10px 30px -22px rgba(21,27,38,.8)}
+.notice{
+  background:var(--ink);
+  color:#e9e6df;
+  font-size:13.5px;
+  letter-spacing:.01em;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;overflow:hidden}
+.notice .tag{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-weight:700;
+  font-size:11.5px;padding:2px 9px;border-radius:999px;letter-spacing:.08em;
+}
+.notice .ticker{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cfd3da}
+.notice .ticker b{color:#fff;font-weight:600}
+.notice .ticker i{color:var(--accent-2);font-style:normal;margin-inline:10px}
+
+header.site-head{background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-row{display:flex;align-items:center;gap:18px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand .mark{
+  width:42px;height:42px;border-radius:12px;background:var(--ink);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.brand .mark svg{width:24px;height:24px}
+.brand .txt strong{display:block;font-size:19px;letter-spacing:.02em;font-weight:900}
+.brand .txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:.22em}
+nav.main-nav{margin-inline:auto}
+nav.main-nav ul{display:flex;gap:4px}
+nav.main-nav a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:14.5px;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+nav.main-nav a:hover{background:#f0ece4;color:var(--accent)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:190px;border:1px solid var(--line);background:#faf8f4;border-radius:999px;
+  padding:9px 14px 9px 38px;font-size:13.5px;color:var(--ink);outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--accent);background:#fff;width:230px;box-shadow:0 0 0 3px rgba(255,90,60,.12)}
+.search-box .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:15px;height:15px;opacity:.5}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);right:0;width:290px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:10px;font-size:13px;display:none;z-index:70;
+}
+.search-hint.show{display:block}
+.search-hint li{padding:7px 9px;border-radius:8px;color:var(--ink-2);cursor:pointer}
+.search-hint li:hover{background:#fbf1ec;color:var(--accent)}
+.search-hint .empty{color:var(--muted);padding:7px 9px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px -12px rgba(255,90,60,.9)}
+.btn-primary:hover{transform:translateY(-2px);background:#f04a2c}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-soft{background:#efeae1;color:var(--ink-2)}
+.btn-soft:hover{background:#e5dfd3}
+.burger{display:none;width:42px;height:42px;border-radius:11px;border:1px solid var(--line);place-items:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav ul{padding:10px 0 16px}
+.mobile-nav a{display:block;padding:11px 6px;font-weight:600;border-bottom:1px dashed var(--line)}
+
+/* ---------- hero ---------- */
+.hero{padding:44px 0 10px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:16px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.1;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(255,176,32,.35);z-index:-1;
+}
+.hero .lede{margin:18px 0 0;font-size:16.5px;color:var(--ink-2);max-width:34em}
+.hero .intro{
+  margin:18px 0 0;padding:16px 18px;background:#fff;border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;font-size:14.5px;color:#3d4654;box-shadow:var(--shadow);
+}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 0}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px}
+.stats b{display:block;font-size:23px;font-weight:900;letter-spacing:-.02em}
+.stats b i{font-style:normal;font-size:13px;color:var(--accent);margin-left:2px}
+.stats span{font-size:12px;color:var(--muted)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-art{position:relative}
+.hero-art .frame{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3.35;object-fit:cover}
+.hero-art .float-card{
+  position:absolute;right:-8px;bottom:-20px;background:#fff;border-radius:14px;padding:13px 16px;
+  box-shadow:0 20px 40px -22px rgba(21,27,38,.6);border:1px solid var(--line);max-width:250px;
+}
+.hero-art .float-card strong{display:block;font-size:13.5px}
+.hero-art .float-card span{font-size:12px;color:var(--muted)}
+.hero-art .float-card .bar{height:6px;border-radius:99px;background:#efeae1;margin-top:9px;overflow:hidden}
+.hero-art .float-card .bar i{display:block;height:100%;width:78%;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+
+/* ---------- generic section ---------- */
+.sec{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(24px,2.9vw,34px)}
+.sec-head .kicker{font-size:12.5px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:8px;display:block}
+.sec-head p{color:var(--muted);font-size:14px;max-width:38em;margin-top:8px}
+.link-more{font-size:14px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:2px}
+.link-more:hover{color:var(--accent)}
+
+/* focus */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .body{padding:22px 24px 24px}
+.focus-main h3{font-size:23px}
+.focus-main p{color:#3d4654;font-size:14.5px;margin-top:10px}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.chip{background:#f3efe8;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:600;color:var(--ink-2)}
+.chip.hot{background:#ffe6df;color:#c93a20}
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.mini-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;transition:.2s}
+.mini-card:hover{transform:translateX(4px);border-color:var(--accent)}
+.mini-card .num{font-size:22px;font-weight:900;color:var(--accent);line-height:1;flex:0 0 auto;width:32px}
+.mini-card h3{font-size:15.5px}
+.mini-card p{font-size:12.8px;color:var(--muted);margin-top:5px}
+
+/* video list */
+.video-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.v-item{
+  display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;gap:20px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;transition:.22s;
+}
+.v-item:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#d9d3c8}
+.v-item .thumb{position:relative;border-radius:11px;overflow:hidden;aspect-ratio:16/9;background:#eae5db}
+.v-item .thumb img{width:100%;height:100%;object-fit:cover}
+.v-item .thumb .play{
+  position:absolute;inset:auto 8px 8px auto;background:rgba(21,27,38,.82);color:#fff;font-size:11px;
+  padding:3px 9px;border-radius:99px;font-weight:700;letter-spacing:.04em;
+}
+.v-item h3{font-size:17px}
+.v-item p{font-size:13.5px;color:var(--muted);margin-top:6px}
+.v-item .m-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px;font-size:12px;color:var(--muted);align-items:center}
+.v-item .m-line .dot{width:4px;height:4px;border-radius:99px;background:#c8c2b6}
+.acts{display:flex;flex-direction:column;gap:8px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--ink-2);
+  border:1px solid var(--line);border-radius:99px;padding:6px 12px;transition:.18s;justify-content:center;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);background:#fff7f4}
+.icon-btn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* 关键词解析 */
+.analysis{background:var(--ink);color:#e8e6e0;border-radius:24px;padding:clamp(26px,4vw,54px)}
+.analysis .sec-head h2{color:#fff}
+.analysis .sec-head .kicker{color:var(--accent-2)}
+.analysis .sec-head p{color:#9aa2ae}
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.analysis-block{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:15px;padding:22px}
+.analysis-block h3{font-size:17px;color:#fff;margin-bottom:9px}
+.analysis-block h3 span{color:var(--accent-2);margin-right:7px}
+.analysis-block p{font-size:13.8px;color:#a9b0bb;line-height:1.85}
+
+/* topics / specials */
+.special-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.special{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.special .cover{aspect-ratio:16/9;overflow:hidden}
+.special .cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.special:hover .cover img{transform:scale(1.05)}
+.special .s-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.special h3{font-size:17.5px}
+.special .s-desc{font-size:13.4px;color:var(--muted);margin-top:8px}
+.special .status{font-size:11.5px;font-weight:700;color:#1d8a5b;background:#e4f5ec;border-radius:99px;padding:2px 10px;align-self:flex-start;margin-top:10px}
+.special .status.soon{color:#a2650a;background:#fdf1da}
+.special ul{margin-top:13px;border-top:1px dashed var(--line);padding-top:11px;font-size:13px;color:#3d4654}
+.special ul li{padding:5px 0;display:flex;gap:8px}
+.special ul li::before{content:"›";color:var(--accent);font-weight:800}
+
+/* authors */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,258px),1fr));gap:18px}
+.author{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:12px;transition:.22s}
+.author:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:19px;color:#fff;flex:0 0 auto}
+.a-top{display:flex;align-items:center;gap:12px}
+.a-top strong{font-size:16px;display:block}
+.a-top span{font-size:12px;color:var(--muted)}
+.author p{font-size:13.2px;color:#4a5361}
+.a-meta{display:flex;gap:14px;font-size:12.2px;color:var(--muted);margin-top:auto;padding-top:10px;border-top:1px dashed var(--line)}
+.a-meta b{color:var(--ink);font-size:13.5px}
+.author .more{align-self:flex-start;font-size:12.5px;font-weight:700;color:var(--accent);border-bottom:1.5px solid transparent}
+.author .more:hover{border-color:var(--accent)}
+
+/* reviews */
+.rev-grid{columns:2;column-gap:18px}
+.rev{
+  break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:16px;
+}
+.rev .u{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.rev .u .avatar{width:34px;height:34px;font-size:13px}
+.rev .u strong{font-size:13.5px;display:block}
+.rev .u span{font-size:11.5px;color:var(--muted)}
+.rev p{font-size:13.4px;color:#3d4654}
+.rev .stars{color:var(--accent-2);font-size:12.5px;letter-spacing:2px;margin-top:8px}
+.rev-score{
+  break-inside:avoid;background:linear-gradient(140deg,#fff6f2,#fdf0e2);border:1px solid #f6ddcd;border-radius:14px;
+  padding:18px;margin-bottom:16px;display:flex;align-items:center;gap:18px;
+}
+.rev-score .big{font-size:40px;font-weight:900;line-height:1;color:var(--accent)}
+.rev-score small{display:block;font-size:12px;color:var(--muted)}
+
+/* news + partners + faq */
+.bottom-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.news h2{font-size:21px;margin-bottom:14px}
+.news li{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:13.6px;align-items:flex-start}
+.news li:last-child{border-bottom:0}
+.news time{flex:0 0 78px;font-size:12px;color:var(--accent);font-weight:700;padding-top:2px}
+.news a:hover{color:var(--accent)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;font-size:13px;font-weight:700;color:var(--ink-2);transition:.2s}
+.partner:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.partner small{display:block;font-weight:500;font-size:11px;color:var(--muted);margin-top:2px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.faq h2{font-size:21px;margin-bottom:8px}
+.faq details{border-bottom:1px dashed var(--line);padding:12px 0}
+.faq details:last-of-type{border-bottom:0}
+.faq summary{font-size:14px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:900;font-size:17px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:13.2px;color:var(--muted);margin-top:9px;padding-right:18px}
+
+/* cta band */
+.cta-band{background:var(--accent);border-radius:24px;padding:clamp(26px,4vw,46px);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px}
+.cta-band h2{font-size:clamp(22px,2.8vw,30px);max-width:20em}
+.cta-band p{font-size:14px;color:#ffe4dd;margin-top:8px;max-width:34em}
+.cta-band .btn-ghost{border-color:#fff;color:#fff}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--accent)}
+
+/* footer */
+footer.site-footer{background:var(--ink);color:#b9bfc9;padding:52px 0 28px;margin-top:56px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,.75fr));gap:30px}
+.foot-brand .brand .mark{background:var(--accent)}
+.foot-brand .brand .txt strong{color:#fff}
+.foot-brand .brand .txt span{color:#8b93a0}
+.foot-brand p{font-size:13px;margin-top:16px;max-width:26em;line-height:1.85}
+footer h4{color:#fff;font-size:13.5px;letter-spacing:.08em;margin-bottom:13px}
+footer li{font-size:13px;padding:5px 0}
+footer a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:20px;font-size:12.3px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:#8b93a0}
+
+/* back top & toast */
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;
+  display:grid;place-items:center;box-shadow:0 12px 26px -12px rgba(21,27,38,.9);opacity:0;pointer-events:none;transition:.25s;z-index:55;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  font-size:13.5px;padding:11px 20px;border-radius:99px;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 18px 34px -16px rgba(0,0,0,.7);max-width:82vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,20,28,.55);backdrop-filter:blur(3px);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;width:min(560px,100%);max-height:85vh;overflow:auto;padding:26px;
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.6);position:relative;
+}
+.modal h3{font-size:20px;margin-bottom:6px}
+.modal .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal label{display:block;font-size:12.5px;font-weight:700;margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;
+  background:#faf8f4;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--accent);background:#fff}
+.modal textarea{min-height:96px;resize:vertical}
+.modal .close{position:absolute;right:14px;top:12px;width:32px;height:32px;border-radius:50%;background:#f1ede5;display:grid;place-items:center;font-size:17px;color:var(--ink-2)}
+.modal .close:hover{background:var(--accent);color:#fff}
+.modal .m-actions{display:flex;gap:10px;margin-top:20px;justify-content:flex-end}
+
+@media (max-width:1024px){
+  nav.main-nav{display:none}
+  .burger{display:grid}
+  .search-box input{width:150px}
+  .search-box input:focus{width:170px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .focus-grid{grid-template-columns:1fr}
+  .bottom-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  :root{--head-h:104px}
+  .wrap{width:calc(100% - 28px)}
+  .notice .ticker{font-size:12.5px}
+  .head-row{gap:10px;padding:11px 0}
+  .brand .txt span{display:none}
+  .brand .txt strong{font-size:16.5px}
+  .head-tools .search-box{display:none}
+  .head-tools .btn-primary{padding:8px 14px;font-size:13px}
+  .rev-grid{columns:1}
+  .v-item{grid-template-columns:1fr;gap:14px}
+  .v-item .thumb{aspect-ratio:16/9}
+  .acts{flex-direction:row;justify-content:flex-end;flex-wrap:wrap}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:last-child{grid-column:1/-1}
+  .partners{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-art .float-card{position:static;margin-top:14px;max-width:none}
+  .sec{padding:40px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="top-stack">
+  <div class="notice" id="noticeBar">
+    <div class="wrap">
+      <span class="tag">最新发布</span>
+      <p class="ticker"><b>「男人网址·冬季成长季」专题上线</b>，新增《30天体能重启计划》第 1–6 集<i>·</i><b>创作者招募计划</b>本周开放报名通道<i>·</i>《城市探索》系列更新 4 条新片</p>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="男人网址 官方网站首页">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M7 25V7l9 8 9-8v18" stroke="#ff5a3c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="txt"><strong>男人网址</strong><span>MEN VIDEO HUB</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点</a></li>
+          <li><a href="#videos">视频</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#specials">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#help">帮助中心</a></li>
+        </ul>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#151b26" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="#151b26" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索视频、作者、专题" aria-label="站内搜索" autocomplete="off">
+          <div class="search-hint" id="searchHint" role="listbox"></div>
+        </div>
+        <button class="btn btn-primary" data-modal="submitModal">我要投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#specials">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#help">帮助中心</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">男人网址 · 官方网站</span>
+        <h1 id="heroTitle">男人网址：为成年男性打造的<em>原创视频</em>内容平台</h1>
+        <p class="lede">从职场进阶到体能管理，从户外探索到手工与情感，我们以专业团队持续运营高品质影像，让每一次观看都成为可执行的成长方案。</p>
+        <p class="intro">作为深耕男性生活方式垂直领域的视频品牌，男人网址官网汇聚 1200 余位创作者，围绕真实、可复用的经验生产精品内容。我们坚持正版、高清、原创，以用户至上的态度打磨每一条视频，也以开放的内容生态陪伴企业与创作者共同成长。</p>
+        <div class="stats">
+          <div><b>1200<i>+</i></b><span>签约创作者</span></div>
+          <div><b>8600<i>万</i></b><span>累计播放</span></div>
+          <div><b>4.9<i>分</i></b><span>用户口碑评分</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">观看热门视频</a>
+          <a class="btn btn-ghost" href="#analysis">了解平台定位</a>
+          <button class="btn btn-soft" data-modal="submitModal">上传作品</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 670'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23151b26'/%3E%3Cstop offset='1' stop-color='%23323f52'/%3E%3C/linearGradient%3E%3ClinearGradient id='sun' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb020'/%3E%3Cstop offset='1' stop-color='%23ff5a3c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='670' fill='url(%23bg)'/%3E%3Ccircle cx='600' cy='170' r='96' fill='url(%23sun)' opacity='.92'/%3E%3Cpath d='M0 470 L150 360 L300 430 L470 300 L620 390 L800 280 L800 670 L0 670 Z' fill='%230e131b'/%3E%3Cpath d='M0 540 L180 470 L340 530 L520 440 L700 500 L800 460 L800 670 L0 670 Z' fill='%231c2431'/%3E%3Cg stroke='%23ff5a3c' stroke-width='6' fill='none' stroke-linecap='round'%3E%3Cpath d='M180 300 L250 300 L250 380 L320 380'/%3E%3Cpath d='M180 380 L220 380'/%3E%3C/g%3E%3Cg fill='%23f3f1ec' opacity='.9'%3E%3Crect x='90' y='120' width='190' height='9' rx='4.5'/%3E%3Crect x='90' y='148' width='120' height='9' rx='4.5'/%3E%3Crect x='90' y='176' width='150' height='9' rx='4.5'/%3E%3C/g%3E%3Cg fill='%23ff5a3c'%3E%3Ccircle cx='680' cy='420' r='7'/%3E%3Ccircle cx='710' cy='420' r='7'/%3E%3Ccircle cx='740' cy='420' r='7'/%3E%3C/g%3E%3C/svg%3E" width="800" height="670" alt="男人网址官网首屏主视觉：深色山谷剪影与橙红日轮，象征男性成长路径">
+        </div>
+        <div class="float-card">
+          <strong>本周内容完成度</strong>
+          <span>冬季成长季专题 · 已上线 6 集</span>
+          <div class="bar"><i style="width:78%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS -->
+  <section class="sec" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">FOCUS · 焦点推荐</span>
+          <h2 id="focusTitle">男人网址官网焦点：三条值得完整看完的精品内容</h2>
+          <p>编辑部从本周新片与高口碑作品中选出焦点内容，覆盖体能、职场与城市观察，均由平台创作者原创出品。</p>
+        </div>
+        <a class="link-more" href="#videos">全部视频 ›</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8a4c'/%3E%3Cstop offset='1' stop-color='%23c93018'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='url(%23g1)'/%3E%3Cg fill='%23151b26'%3E%3Crect x='110' y='330' width='80' height='120' rx='8'/%3E%3Crect x='210' y='290' width='80' height='160' rx='8'/%3E%3Crect x='310' y='250' width='80' height='200' rx='8'/%3E%3Crect x='410' y='300' width='80' height='150' rx='8'/%3E%3Crect x='510' y='220' width='80' height='230' rx='8'/%3E%3Crect x='610' y='270' width='80' height='180' rx='8'/%3E%3Crect x='710' y='190' width='80' height='260' rx='8'/%3E%3C/g%3E%3Ccircle cx='790' cy='115' r='46' fill='%23ffb020'/%3E%3Cg fill='%23fff' opacity='.82'%3E%3Crect x='110' y='80' width='240' height='12' rx='6'/%3E%3Crect x='110' y='112' width='160' height='12' rx='6'/%3E%3C/g%3E%3C/svg%3E" width="960" height="540" alt="焦点视频封面：橙红渐变球场与阶梯状训练栏，对应30天体能重启计划">
+          <div class="body">
+            <div class="meta-row"><span class="chip hot">本期焦点</span><span class="chip">体能</span><span>作者：陈野</span><span>·</span><span>播放 128.6 万</span></div>
+            <h3>30 天体能重启计划（第 3 集）：办公室人群的肩颈与核心重建</h3>
+            <p>一套面向久坐人群的 20 分钟训练流程，从热身、呼吸节奏到核心激活逐步拆解。视频附完整动作清单与替代动作，适合在家、在健身房或出差酒店完成。作者陈野是国家认证体能教练，长期为中年男性设计低冲击训练方案。</p>
+            <div class="meta-row">
+              <button class="icon-btn" data-like="f1"><span>♡</span><b>2.4k</b></button>
+              <button class="icon-btn" data-fav="f1">☆ 收藏</button>
+              <button class="icon-btn" data-copy="https://example.com/video/30day-fitness-3">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="mini-card">
+            <span class="num">02</span>
+            <div>
+              <h3>职场沟通的 5 个错误开场白，以及更稳的替代说法</h3>
+              <p>作者：周止 · 职场 · 播放 62.3 万 · 收藏 1.8 万</p>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="num">03</span>
+            <div>
+              <h3>城市探索：凌晨四点的水产批发市场，一天从这里开始</h3>
+              <p>作者：阿城 · 城市探索 · 播放 54.1 万 · 收藏 9.6k</p>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="num">04</span>
+            <div>
+              <h3>木作入门第 2 讲：只用三块木料做一张边几</h3>
+              <p>作者：老木 · 手作 · 播放 47.8 万 · 收藏 1.2 万</p>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="num">05</span>
+            <div>
+              <h3>访谈：40 岁辞职去跑越野，他把生活重新排序</h3>
+              <p>作者：林一 · 人物访谈 · 播放 39.5 万 · 收藏 7.4k</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO LIST -->
+  <section class="sec" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">VIDEOS · 热门视频流</span>
+          <h2 id="videosTitle">男人网址热门视频：真实经验组成的精品内容库</h2>
+          <p>以下六条视频来自不同垂直领域，包含标题、简介、标签与创作者数据，可直接点赞、收藏与分享。</p>
+        </div>
+      </div>
+
+      <div class="video-layout">
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231d2b3a'/%3E%3Ccircle cx='370' cy='70' r='40' fill='%23ffb020'/%3E%3Cpath d='M0 200 L120 130 L230 185 L340 120 L480 175 L480 270 L0 270 Z' fill='%230f1721'/%3E%3Cpath d='M150 60 L250 105 L150 150 Z' fill='%23ff5a3c'/%3E%3C/svg%3E" width="480" height="270" alt="视频封面：深夜蓝调山谷与橙色三角播放标志，对应职场沟通话题">
+            <span class="play">12:36</span>
+          </div>
+          <div>
+            <h3>职场沟通的 5 个错误开场白，以及更稳的替代说法</h3>
+            <p>用真实会议录音复盘开场白失效的原因，并给出 5 组可直接替换的句式，包含向上汇报、跨部门协作与冲突场景。</p>
+            <div class="m-line"><span class="chip">职场</span><span class="chip">沟通</span><span>周止</span><span class="dot"></span><span>播放 62.3 万</span><span class="dot"></span><span>点赞 3.1 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v1"><span>♡</span><b>3.1k</b></button>
+            <button class="icon-btn" data-fav="v1">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/work-talk-5">复制链接</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f3e8d8'/%3E%3Cg fill='%23b97a4a'%3E%3Crect x='40' y='150' width='120' height='90' rx='6'/%3E%3Crect x='170' y='120' width='90' height='120' rx='6'/%3E%3Crect x='270' y='160' width='130' height='80' rx='6'/%3E%3C/g%3E%3Cg stroke='%235b3a22' stroke-width='5' fill='none'%3E%3Cpath d='M100 150 v-45 h50 v45'/%3E%3Cpath d='M210 120 v-35 h30 v35'/%3E%3C/g%3E%3Ccircle cx='380' cy='80' r='34' fill='%23e0a34c'/%3E%3C/svg%3E" width="480" height="270" alt="视频封面：木色工作台与板材结构线稿，对应木作边几制作教程">
+            <span class="play">18:02</span>
+          </div>
+          <div>
+            <h3>木作入门第 2 讲：只用三块木料做一张边几</h3>
+            <p>从选料、刨平、榫接定位到表面处理完整记录，含工具清单与常见失误对照表，适合零基础起步的手作爱好者。</p>
+            <div class="m-line"><span class="chip">手作</span><span class="chip">教程</span><span>老木</span><span class="dot"></span><span>播放 47.8 万</span><span class="dot"></span><span>点赞 2.2 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v2"><span>♡</span><b>2.2k</b></button>
+            <button class="icon-btn" data-fav="v2">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/wood-2">复制链接</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%230b1220'/%3E%3Cg fill='%23ffd166'%3E%3Ccircle cx='90' cy='70' r='5'/%3E%3Ccircle cx='200' cy='45' r='4'/%3E%3Ccircle cx='330' cy='90' r='6'/%3E%3Ccircle cx='420' cy='55' r='4'/%3E%3Ccircle cx='150' cy='120' r='4'/%3E%3C/g%3E%3Crect x='0' y='195' width='480' height='75' fill='%23151f2e'/%3E%3Cg fill='%23ff5a3c'%3E%3Crect x='120' y='150' width='18' height='45'/%3E%3Crect x='180' y='135' width='18' height='60'/%3E%3Crect x='240' y='165' width='18' height='30'/%3E%3C/g%3E%3C/svg%3E" width="480" height="270" alt="视频封面：深夜城市灯火与橙色柱状轮廓，对应凌晨水产市场纪录">
+            <span class="play">22:18</span>
+          </div>
+          <div>
+            <h3>城市探索：凌晨四点的水产批发市场，一天从这里开始</h3>
+            <p>跟拍三位摊主从进货、分拣到开市的完整流程，记录城市运转中被忽略的一环，也拍下他们关于生计的真实表达。</p>
+            <div class="m-line"><span class="chip">城市探索</span><span class="chip">纪录</span><span>阿城</span><span class="dot"></span><span>播放 54.1 万</span><span class="dot"></span><span>点赞 2.6 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v3"><span>♡</span><b>2.6k</b></button>
+            <button class="icon-btn" data-fav="v3">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/market-4am">复制链接</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23e9f0ec'/%3E%3Cpath d='M0 210 L90 150 L180 195 L270 130 L360 180 L480 120 L480 270 L0 270 Z' fill='%233d6b52'/%3E%3Ccircle cx='360' cy='80' r='38' fill='%23ffb020'/%3E%3Cpath d='M110 205 q40 -60 80 0' stroke='%23151b26' stroke-width='6' fill='none'/%3E%3C/svg%3E" width="480" height="270" alt="视频封面：浅绿山径与橙日，对应越野跑者访谈">
+            <span class="play">15:47</span>
+          </div>
+          <div>
+            <h3>访谈：40 岁辞职去跑越野，他把生活重新排序</h3>
+            <p>一场关于选择与代价的长谈，聊训练、家庭协商、收入变化与身体反馈，没有励志口号，只有具体经验和诚实回答。</p>
+            <div class="m-line"><span class="chip">人物访谈</span><span class="chip">户外</span><span>林一</span><span class="dot"></span><span>播放 39.5 万</span><span class="dot"></span><span>点赞 1.9 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v4"><span>♡</span><b>1.9k</b></button>
+            <button class="icon-btn" data-fav="v4">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/trail-interview">复制链接</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%232a1f18'/%3E%3Cg fill='%23c9662f'%3E%3Crect x='60' y='130' width='360' height='14' rx='7'/%3E%3Crect x='90' y='170' width='300' height='10' rx='5'/%3E%3C/g%3E%3Cg fill='%23f4d7a1'%3E%3Ccircle cx='150' cy='95' r='26'/%3E%3Ccircle cx='240' cy='95' r='26'/%3E%3Ccircle cx='330' cy='95' r='26'/%3E%3C/g%3E%3Crect x='0' y='210' width='480' height='60' fill='%2314100c'/%3E%3C/svg%3E" width="480" height="270" alt="视频封面：暖棕厨房台面与三只面团，对应家庭面食烹饪教学">
+            <span class="play">09:54</span>
+          </div>
+          <div>
+            <h3>一人食也要认真：三种基础面团，一周晚餐不用愁</h3>
+            <p>用同一份基础面团延伸出三种做法，含发酵时间对照与冷藏保存建议，专为下班后时间有限的独居男性设计。</p>
+            <div class="m-line"><span class="chip">美食</span><span class="chip">实用技巧</span><span>苏禾</span><span class="dot"></span><span>播放 71.2 万</span><span class="dot"></span><span>点赞 4.3 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v5"><span>♡</span><b>4.3k</b></button>
+            <button class="icon-btn" data-fav="v5">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/dough-3">复制链接</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%231b1f2a'/%3E%3Cg stroke='%2358c6e0' stroke-width='3' fill='none'%3E%3Cpath d='M40 230 L140 150 L240 190 L340 110 L440 160'/%3E%3Ccircle cx='140' cy='150' r='6' fill='%2358c6e0'/%3E%3Ccircle cx='340' cy='110' r='6' fill='%2358c6e0'/%3E%3C/g%3E%3Cg fill='%23f3f1ec' opacity='.85'%3E%3Crect x='40' y='50' width='180' height='10' rx='5'/%3E%3Crect x='40' y='76' width='120' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E" width="480" height="270" alt="视频封面：深色数据曲线与青色节点，对应智能家居科技测评">
+            <span class="play">14:21</span>
+          </div>
+          <div>
+            <h3>三件百元级智能家居设备，到底哪件值得买</h3>
+            <p>从响应延迟、断网表现、隐私设置三个维度实测，给出购买建议与不推荐清单，附 30 天使用记录。</p>
+            <div class="m-line"><span class="chip">科技</span><span class="chip">深度测评</span><span>陆方</span><span class="dot"></span><span>播放 88.4 万</span><span class="dot"></span><span>点赞 5.2 万</span></div>
+          </div>
+          <div class="acts">
+            <button class="icon-btn" data-like="v6"><span>♡</span><b>5.2k</b></button>
+            <button class="icon-btn" data-fav="v6">☆ 收藏</button>
+            <button class="icon-btn" data-copy="https://example.com/video/smart-home-test">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section class="sec" id="analysis" aria-labelledby="anaTitle">
+    <div class="wrap">
+      <div class="analysis">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">ANALYSIS · 关键词解析</span>
+            <h2 id="anaTitle">男人网址是什么：一个视频品牌的内容方法论</h2>
+            <p>关于这个平台、它的行业位置与内容标准，我们用四个层面解释清楚。</p>
+          </div>
+        </div>
+        <div class="analysis-grid">
+          <div class="analysis-block">
+            <h3><span>01</span>品牌定位：从“内容合集”到可执行的成长方案</h3>
+            <p>男人网址并不是简单堆叠视频的聚合站点，而是一个围绕成年男性真实处境搭建的原创视频品牌。我们把选题限定在能被具体执行的范围内：一次训练怎么做、一场汇报怎么开口、一件家具如何下手。官网对每一条上线内容设有三重复核——事实核查、动作示范可复现性、以及是否提供替代方案。正因如此，平台在体能、职场、手作等垂直领域积累了稳定口碑，成为不少用户每次遇到新问题时的首选检索入口。</p>
+          </div>
+          <div class="analysis-block">
+            <h3><span>02</span>内容生态：创作者、企业与合作方如何共同参与</h3>
+            <p>平台采取签约创作者与开放投稿并行的机制。签约创作者负责系列化内容，保证专题的连续性与专业度；开放投稿则让真实经验有机会被看见。企业与品牌方以合规合作方式参与，内容需标注合作属性，且不得干预测评结论。这种结构让内容生态保持多元而不失品质：既有专业教练的系统课程，也有普通用户记录的一次失败尝试。我们相信，包容不同经验层次，才能让社区保持长期活力。</p>
+          </div>
+          <div class="analysis-block">
+            <h3><span>03</span>品质标准：高清、正版、可追溯的制作流程</h3>
+            <p>所有重点内容以高清规格交付，画面、字幕、片头片尾统一模板。每条视频需附带素材来源与授权说明，音乐、字体、影像素材均使用正版渠道。制作流程分为选题会、脚本评审、拍摄、剪辑、技术与内容双重审核、上线后 7 天数据复盘六个环节。对于涉及健康、财务、法律的选题，平台要求作者提供资质或引用来源说明，避免误导。这套流程让“专业”不只是一个宣传词，而是可被验证的操作细节。</p>
+            <p style="margin-top:10px;color:#cfd6e0">我们同样重视社会责任：涉及极限挑战、器材改装等内容会添加风险提示，未成年人保护与隐私处理写入创作者手册。</p>
+          </div>
+          <div class="analysis-block">
+            <h3><span>04</span>社区与陪伴：评论、榜单与长期运营</h3>
+            <p>社区不是内容的附属品。男人网址官网设有短评、评分摘要与每周榜单，用户的反馈会进入选题池；高赞评论常被作者回应甚至拍成续集。平台持续运营五年，形成相对稳定的节奏：每周三次更新、每月一次专题、每季度一次创作者招募。我们不追求短期爆款，而更在意内容能否在半年后仍被搜索、被收藏、被转发给朋友。这种温和但持续的陪伴，是平台最看重的品牌资产，也是用户评价中反复出现的词。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALS -->
+  <section class="sec" id="specials" aria-labelledby="spTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">SERIES · 专题企划</span>
+          <h2 id="spTitle">男人网址专题企划：围绕一个主题讲透一件事</h2>
+          <p>每个专题由 3–8 集组成，按更新节奏持续发布，可完整追完也可单独观看。</p>
+        </div>
+      </div>
+      <div class="special-grid">
+        <article class="special">
+          <div class="cover"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23ff6b3d'/%3E%3Cg fill='%23151b26'%3E%3Crect x='70' y='120' width='34' height='110' rx='8'/%3E%3Crect x='140' y='90' width='34' height='140' rx='8'/%3E%3Crect x='210' y='140' width='34' height='90' rx='8'/%3E%3Crect x='280' y='60' width='34' height='170' rx='8'/%3E%3Crect x='350' y='110' width='34' height='120' rx='8'/%3E%3C/g%3E%3Ccircle cx='400' cy='55' r='26' fill='%23ffd166'/%3E%3C/svg%3E" width="480" height="270" alt="专题封面：橙红背景与阶梯状训练柱，对应冬季成长季专题"></div>
+          <div class="s-body">
+            <h3>冬季成长季：30 天体能重启</h3>
+            <p class="s-desc">面向久坐男性设计的低冲击训练专题，覆盖肩颈、核心、心肺与睡眠恢复四个模块，每集 15–22 分钟。</p>
+            <span class="status">更新中 · 已上线 6 集</span>
+            <ul>
+              <li>第 1 集：先学会呼吸，再开始训练</li>
+              <li>第 3 集：办公室人群的肩颈与核心重建</li>
+              <li>第 6 集：睡眠质量与恢复节奏怎么排</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="special">
+          <div class="cover"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23141c27'/%3E%3Cg stroke='%2358c6e0' stroke-width='2.5' fill='none'%3E%3Cpath d='M50 210 L150 160 L250 190 L350 130 L440 165'/%3E%3C/g%3E%3Cg fill='%23ff5a3c'%3E%3Crect x='60' y='60' width='130' height='9' rx='4.5'/%3E%3Crect x='60' y='86' width='90' height='9' rx='4.5'/%3E%3C/g%3E%3Ccircle cx='390' cy='80' r='30' fill='%23ffb020' opacity='.9'/%3E%3C/svg%3E" width="480" height="270" alt="专题封面：深色曲线图与橙色圆点，对应效率工作的隐藏成本专题"></div>
+          <div class="s-body">
+            <h3>效率工作的隐藏成本</h3>
+            <p class="s-desc">从会议、沟通、工具三条线拆解“看起来很忙”的原因，并给出可落地的调整方案，含真实工作场景复盘。</p>
+            <span class="status">已完结 · 共 5 集</span>
+            <ul>
+              <li>第 2 集：为什么你的会议总在重复结论</li>
+              <li>第 4 集：工具越多，效率越低的三种情形</li>
+              <li>第 5 集：把注意力当成预算来管理</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="special">
+          <div class="cover"><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23e7e0d2'/%3E%3Cg fill='%23945b2e'%3E%3Crect x='50' y='170' width='120' height='70' rx='6'/%3E%3Crect x='180' y='140' width='110' height='100' rx='6'/%3E%3Crect x='300' y='180' width='130' height='60' rx='6'/%3E%3C/g%3E%3Ccircle cx='380' cy='80' r='36' fill='%23c98a3e'/%3E%3Cpath d='M90 170 v-50 h60 v50' stroke='%235b3a22' stroke-width='5' fill='none'/%3E%3C/svg%3E" width='480' height='270' alt="专题封面：米色工作台与木料堆叠，对应老木手作公开课专题"></div>
+          <div class="s-body">
+            <h3>老木手作公开课</h3>
+            <p class="s-desc">从零基础到独立完成一件家具，涵盖工具认知、材料选择、榫接与表面处理，每集附图纸与购物清单。</p>
+            <span class="status soon">即将上线 · 已定档 4 集</span>
+            <ul>
+              <li>第 1 集：新手不必买齐的 8 件工具</li>
+              <li>第 2 集：只用三块木料做一张边几</li>
+              <li>第 4 集：上漆与日常养护的细节</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORS -->
+  <section class="sec" id="authors" aria-labelledby="auTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">CREATORS · 创作者矩阵</span>
+          <h2 id="auTitle">男人网址创作者：把自己的经验讲成可用的方法</h2>
+          <p>以下五位长期创作者分别深耕体能、职场、手作、城市纪录与科技测评，构成平台内容生态的稳定骨架。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="a-top">
+            <span class="avatar" style="background:#ff5a3c">陈</span>
+            <div><strong>陈野</strong><span>体能训练 · 签约创作者</span></div>
+          </div>
+          <p>国家认证体能教练，专注中年男性低冲击训练八年。擅长把复杂动作拆成可执行的周计划，视频里几乎不给“坚持就能成功”的口号，只讲负荷、频率与恢复。喜欢在公园跑步，也在教儿子骑车。</p>
+          <div class="a-meta"><span>作品 <b>146</b></span><span>粉丝 <b>82.4万</b></span></div>
+          <button class="more" data-author="陈野">查看作者档案 ›</button>
+        </article>
+
+        <article class="author">
+          <div class="a-top">
+            <span class="avatar" style="background:#2f6f8f">周</span>
+            <div><strong>周止</strong><span>职场沟通 · 签约创作者</span></div>
+          </div>
+          <p>前大型企业组织发展负责人，现独立顾问。视频常以真实会议片段为素材，分析沟通中的权力结构与表达策略。他相信职场问题多半不是性格问题，而是流程与信息的问题，因此内容偏向可复制的句式与脚本。</p>
+          <div class="a-meta"><span>作品 <b>98</b></span><span>粉丝 <b>56.1万</b></span></div>
+          <button class="more" data-author="周止">查看作者档案 ›</button>
+        </article>
+
+        <article class="author">
+          <div class="a-top">
+            <span class="avatar" style="background:#a2650a">木</span>
+            <div><strong>老木</strong><span>手作木工 · 签约创作者</span></div>
+          </div>
+          <p>木工房主理人，做了二十年实木家具。镜头前的手很稳，讲材料时习惯拿边角料举例。他希望更多人明白，手作不是文艺姿态，而是一套关于尺寸、结构与耐心的常识。公开课已更新两季。</p>
+          <div class="a-meta"><span>作品 <b>73</b></span><span>粉丝 <b>41.7万</b></span></div>
+          <button class="more" data-author="老木">查看作者档案 ›</button>
+        </article>
+
+        <article class="author">
+          <div class="a-top">
+            <span class="avatar" style="background:#3d6b52">城</span>
+            <div><strong>阿城</strong><span>城市纪录 · 签约创作者</span></div>
+          </div>
+          <p>纪录片摄影出身，长期拍摄城市边缘职业与日常场景。他的选题常从凌晨开始，跟踪批发市场、夜班公交与代驾司机。画面克制，少配乐，更多保留现场声。他说记录的意义是让人看见彼此。</p>
+          <div class="a-meta"><span>作品 <b>64</b></span><span>粉丝 <b>38.9万</b></span></div>
+          <button class="more" data-author="阿城">查看作者档案 ›</button>
+        </article>
+
+        <article class="author">
+          <div class="a-top">
+            <span class="avatar" style="background:#5a4b8f">陆</span>
+            <div><strong>陆方</strong><span>科技测评 · 签约创作者</span></div>
+          </div>
+          <p>硬件工程师转内容创作，测评以数据和长期使用记录见长。他会明确区分“参数好”和“用起来好”，也会在视频里给出不推荐的理由。团队坚持自购设备，合作内容单独标注，不混入常规测评。</p>
+          <div class="a-meta"><span>作品 <b>112</b></span><span>粉丝 <b>67.5万</b></span></div>
+          <button class="more" data-author="陆方">查看作者档案 ›</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="sec" id="reviews" aria-labelledby="rvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">COMMUNITY · 用户评价</span>
+          <h2 id="rvTitle">男人网址口碑：来自社区的真实短评</h2>
+          <p>评价来自官网注册用户，包含不同长度与维度，平台不做筛选性删除，仅处理违规内容。</p>
+        </div>
+      </div>
+      <div class="rev-grid">
+        <div class="rev-score">
+          <div><span class="big">4.9</span><small>综合口碑评分</small></div>
+          <div style="font-size:13px;color:#7a5b4a">共 12,860 条有效评价<br>内容质量 · 实用性 · 社区氛围 三项均高于 4.8</div>
+        </div>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#2f6f8f">李</span><div><strong>李工</strong><span>注册 2 年</span></div></div>
+          <p>体能专题是真的能跟着做。第三集肩颈那套，我在酒店房间练了两周，明显没那么僵。作者把替代动作也讲了，这点很实在。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#a2650a">王</span><div><strong>老王的木工桌</strong><span>注册 1 年</span></div></div>
+          <p>木作公开课让我第一次做出能用的东西。图纸给得清楚，误差范围也说了，不像有些教程只拍好看的部分。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#3d6b52">赵</span><div><strong>赵一川</strong><span>注册 8 个月</span></div></div>
+          <p>城市探索那期水产市场我看了两遍。没有配煽情音乐，就是现场声，反而更有力量。希望多拍这类。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#5a4b8f">程</span><div><strong>程序员小程</strong><span>注册 3 年</span></div></div>
+          <p>科技测评的长期使用记录很有参考价值，比首发开箱靠谱。不过更新速度可以再快一点，有些新品等得久了。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#ff5a3c">孙</span><div><strong>孙小满</strong><span>注册 5 个月</span></div></div>
+          <p>投稿流程比想象中顺，上传后三天收到反馈，虽然没通过但给了具体修改建议，不是模板回复。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#2f6f8f">吴</span><div><strong>吴律</strong><span>注册 2 年</span></div></div>
+          <p>职场沟通的内容帮助我调整了汇报结构。缺点是部分片子偏长，通勤时看不完，希望出十分钟精简版。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#3d6b52">何</span><div><strong>何叔</strong><span>注册 4 年</span></div></div>
+          <p>用这个平台三年多，最喜欢的是它不制造焦虑。讲问题也讲局限，看完不会觉得自己很差劲。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="rev">
+          <div class="u"><span class="avatar" style="background:#a2650a">林</span><div><strong>林间跑步</strong><span>注册 7 个月</span></div></div>
+          <p>越野访谈那期回答很诚实，聊到收入和家庭协商没有回避。这类内容在别的地方不太看得到。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / PARTNERS / FAQ -->
+  <section class="sec" id="help" aria-labelledby="helpTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">NEWS · 动态与帮助</span>
+          <h2 id="helpTitle">男人网址企业动态、合作品牌与常见问题</h2>
+          <p>品牌公告、内容更新与合作信息在此同步，帮助中心汇总最常见的使用疑问。</p>
+        </div>
+      </div>
+      <div class="bottom-grid">
+        <div>
+          <div class="news">
+            <h2>企业动态</h2>
+            <ul>
+              <li><time>2026.11.28</time><a href="#specials">「冬季成长季」专题上线，30 天体能重启计划开放追更</a></li>
+              <li><time>2026.11.20</time><a href="#authors">第四季度创作者招募开始，开放体能、手作、职场面向上传通道</a></li>
+              <li><time>2026.11.12</time><a href="#videos">官网播放器升级，支持 1080P 高清与字幕记忆位置</a></li>
+              <li><time>2026.10.30</time><a href="#reviews">社区评价体系更新，新增内容实用性单项评分</a></li>
+            </ul>
+          </div>
+          <div class="partners">
+            <div class="partner">山径户外<small>年度内容伙伴</small></div>
+            <div class="partner">木言工房<small>专题联合出品</small></div>
+            <div class="partner">恒动健身<small>训练内容支持</small></div>
+            <div class="partner">知序咨询<small>职场内容顾问</small></div>
+          </div>
+        </div>
+
+        <div class="faq" id="contact">
+          <h2>常见问题</h2>
+          <details open>
+            <summary>男人网址是官方网站吗？</summary>
+            <p>是。本站为男人网址品牌官方网站，展示平台原创视频、专题企划、创作者信息与官方公告，其他同名站点均与本品牌无关。</p>
+          </details>
+          <details>
+            <summary>如何上传自己的视频作品？</summary>
+            <p>点击页面上的“我要投稿”按钮，填写作品名称、简介与授权说明即可提交。审核周期通常为 3–5 个工作日，通过后会收到通知。</p>
+          </details>
+          <details>
+            <summary>平台的视频是正版高清内容吗？</summary>
+            <p>平台重点内容均以高清规格制作，音乐、字体与影像素材来自正版渠道，并在片尾标注授权信息。合作内容会单独标识。</p>
+          </details>
+          <details>
+            <summary>为什么部分视频有风险提示？</summary>
+            <p>涉及体能训练、户外极限或器材改装的视频会添加风险提示，提醒观众根据自身情况调整强度，必要时咨询专业人士。</p>
+          </details>
+          <details>
+            <summary>可以申请成为签约创作者吗？</summary>
+            <p>可以。每季度开放一次招募，需提交三条原创作品与内容方向说明。平台更看重稳定的选题能力与可复现的实用性。</p>
+          </details>
+          <details>
+            <summary>如何联系品牌合作？</summary>
+            <p>合作咨询请通过页脚的商务邮箱联系，注明合作类型、预算区间与内容方向，我们会在两个工作日内回复。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec" style="padding-top:0" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的经验，做成别人真正用得上的视频</h2>
+          <p>男人网址持续运营创作者社区，提供选题支持、拍摄建议与高清发布通道。无论是一次失败尝试，还是一套成熟方法，都值得被认真记录。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-ghost" data-modal="submitModal">报名与投稿</button>
+          <button class="btn btn-soft" data-modal="shareModal">分享官网</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M7 25V7l9 8 9-8v18" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="txt"><strong>男人网址</strong><span>MEN VIDEO HUB</span></span>
+        </a>
+        <p>男人网址官方网站 · 版权所有。专注男性成长与生活方式的原创视频平台，深耕垂直领域，为创作者与企业搭建高品质内容生态，持续运营中。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#specials">专题企划</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#help">帮助中心</a></li>
+          <li><a href="#" data-modal="submitModal">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#help">企业动态</a></li>
+          <li><a href="#" data-modal="submitModal">商务合作</a></li>
+          <li><a href="#help">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 男人网址 版权所有 · 官方网站 · 持续运营中</span>
+      <span>备案号：京ICP备2026000000号-1 · 增值电信业务经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Modal: 投稿 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿 / 报名</h3>
+    <p class="sub">填写基本资料即可提交，审核周期 3–5 个工作日，我们会在通过后联系你。</p>
+    <form id="submitForm">
+      <label for="fName">作者昵称</label>
+      <input id="fName" name="name" type="text" placeholder="例如：老木" required>
+      <label for="fTopic">内容方向</label>
+      <select id="fTopic" name="topic">
+        <option>体能训练</option>
+        <option>职场沟通</option>
+        <option>手作木工</option>
+        <option>城市纪录</option>
+        <option>科技测评</option>
+        <option>其他方向</option>
+      </select>
+      <label for="fLink">作品链接或简介</label>
+      <textarea id="fLink" name="intro" placeholder="简单说明作品内容、时长与授权情况" required></textarea>
+      <div class="m-actions">
+        <button type="button" class="btn btn-soft" data-close>取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal: 分享 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享男人网址官网</h3>
+    <p class="sub">选择一种方式，把平台推荐给需要的朋友。</p>
+    <div style="display:grid;gap:10px">
+      <button class="btn btn-soft" data-share="微信">微信好友</button>
+      <button class="btn btn-soft" data-share="微博">微博</button>
+      <button class="btn btn-soft" data-share="QQ">QQ</button>
+      <button class="btn btn-ghost" data-copy="https://example.com/man-video-hub">复制官网链接</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: 作者档案 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">作者档案</h3>
+    <p class="sub" id="authorName">创作者</p>
+    <p id="authorDesc" style="font-size:14px;color:#3d4654"></p>
+    <div class="m-actions"><button class="btn btn-primary" data-close>知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mobileNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchData = [
+    "30 天体能重启计划：肩颈与核心重建",
+    "职场沟通的 5 个错误开场白",
+    "城市探索：凌晨四点的水产批发市场",
+    "木作入门第 2 讲：三块木料做边几",
+    "越野跑者访谈：40 岁重新排序生活",
+    "三件百元级智能家居设备实测",
+    "老木手作公开课：工具与材料",
+    "冬季成长季专题企划"
+  ];
+  function renderHint(v){
+    var val = v.trim();
+    if(!val){
+      searchHint.classList.remove('show');
+      searchHint.innerHTML = "";
+      return;
+    }
+    var hits = searchData.filter(function(t){ return t.indexOf(val) > -1; });
+    if(hits.length === 0){
+      searchHint.innerHTML = '<div class="empty">没有匹配内容，试试“体能”“职场”“手作”</div>';
+    } else {
+      searchHint.innerHTML = hits.map(function(t){ return '<li tabindex="0">' + t + '</li>'; }).join('');
+    }
+    searchHint.classList.add('show');
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', function(){ renderHint(this.value); });
+    searchInput.addEventListener('focus', function(){ if(this.value) renderHint(this.value); });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        var q = this.value.trim();
+        if(!q){ showToast('请输入搜索关键词'); return; }
+        var hits = searchData.filter(function(t){ return t.indexOf(q) > -1; });
+        if(hits.length){
+          showToast('找到 ' + hits.length + ' 条相关内容：' + hits[0]);
+        } else {
+          showToast('未找到“' + q + '”，可尝试“体能”“职场”“手作”');
+        }
+        searchHint.classList.remove('show');
+      }
+    });
+    searchHint.addEventListener('click', function(e){
+      var li = e.target.closest('li');
+      if(li){
+        searchInput.value = li.textContent;
+        searchHint.classList.remove('show');
+        showToast('正在定位：' + li.textContent);
+      }
+    });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('b');
+      var raw = numEl.textContent.trim();
+      var isK = /k$/i.test(raw);
+      var n = parseFloat(raw);
+      if(likeBtn.classList.toggle('on')){
+        n += 0.1;
+        likeBtn.querySelector('span').textContent = '♥';
+      } else {
+        n -= 0.1;
+        likeBtn.querySelector('span').textContent = '♡';
+      }
+      numEl.textContent = n.toFixed(1) + (isK ? 'k' : '');
+      showToast(likeBtn.classList.contains('on') ? '已点赞' : '已取消点赞');
+      return;
+    }
+
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){ showToast('链接已复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        showToast('链接已复制');
+      }
+      return;
+    }
+
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      showToast('已选择分享到' + shareBtn.getAttribute('data-share') + '（演示环境）');
+      return;
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var lastFocus = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    lastFocus = document.activeElement;
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var first = m.querySelector('input,select,textarea,button');
+    if(first) first.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-modal]');
+    if(t){
+      e.preventDefault();
+      openModal(t.getAttribute('data-modal'));
+      return;
+    }
+    if(e.target.closest('[data-close]')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask) closeModal(mask);
+    }
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(closeModal);
+    }
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('fName').value.trim();
+      if(!name){ showToast('请填写作者昵称'); return; }
+      showToast('提交成功，我们会在 3–5 个工作日内联系你');
+      submitForm.reset();
+      var mask = document.getElementById('submitModal');
+      if(mask) closeModal(mask);
+    });
+  }
+
+  /* ---------- 作者档案弹窗 ---------- */
+  var authorData = {
+    "陈野": "国家认证体能教练，从事男性低冲击训练教学八年，代表作《30 天体能重启计划》。强调负荷管理与恢复节奏，内容以可执行周计划为主。",
+    "周止": "前企业组织发展负责人，现独立顾问，专注职场沟通与协作流程。视频以真实会议复盘为素材，提供可替换的表达脚本。",
+    "老木": "木工房主理人，二十年实木家具经验，主讲《老木手作公开课》。主张手作是一套关于尺寸、结构与耐心的常识。",
+    "阿城": "纪录片摄影出身，长期拍摄城市边缘职业与日常场景。作品保留现场声，较少使用配乐，关注被忽略的日常劳动。",
+    "陆方": "硬件工程师转内容创作，测评以数据与长期使用记录见长，坚持自购设备，合作内容单独标注。"
+  };
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-author]');
+    if(!btn) return;
+    var name = btn.getAttribute('data-author');
+    document.getElementById('authorName').textContent = name + " · 男人网址签约创作者";
+    document.getElementById('authorDesc').textContent = authorData[name] || "暂无更多资料。";
+    openModal('authorModal');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+</body>
+  </html>
